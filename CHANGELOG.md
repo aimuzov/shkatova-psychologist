@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.4.0](https://github.com/aimuzov/shkatova-psychologist/compare/v1.3.2...v1.4.0) (2026-11-30)
+
+
+### Features
+
+* **deploy:** publish Shkatova site and chat images ([#40](https://github.com/aimuzov/shkatova-psychologist/issues/40)) ([004500f](https://github.com/aimuzov/shkatova-psychologist/commit/004500f9614f89bca69ab7d6deb35c9df3c4615f))
+
+
+### Bug Fixes
+
+* **deps:** update astro and svelte ([#46](https://github.com/aimuzov/shkatova-psychologist/issues/46)) ([c389d95](https://github.com/aimuzov/shkatova-psychologist/commit/c389d95cdd0cbd1572bf32bcf55161ffcbde7e47))
+* **deps:** update dependency svelte to v5.59.2 ([#51](https://github.com/aimuzov/shkatova-psychologist/issues/51)) ([b806e10](https://github.com/aimuzov/shkatova-psychologist/commit/b806e109db79791028054ca2faabcab9fb0bce36))
+* **deps:** update nginx docker tag to v1.31 ([#49](https://github.com/aimuzov/shkatova-psychologist/issues/49)) ([9ba67eb](https://github.com/aimuzov/shkatova-psychologist/commit/9ba67eb5373f5764f591750b56a00f84a32a6285))
+
 ## [1.3.2](https://github.com/aimuzov/shkatova-psychologist/compare/v1.3.1...v1.3.2) (2026-10-28)
 
 
